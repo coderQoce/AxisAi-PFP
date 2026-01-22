@@ -24,7 +24,7 @@ function initializeApp() {
   const ctx = canvas.getContext("2d");
 
   const frame = new Image();
-  frame.src = "frame.png";
+  frame.src = "possible.png";
   frame.onload = () => {
     canvas.width = frame.width;
     canvas.height = frame.height;
@@ -126,7 +126,7 @@ function drawInsideFrame(ctx, frameImg, userImg) {
   ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
   
   // Adjust this value: smaller = smaller image, larger = bigger image
-  const scaleFactor = 0.4;
+  const scaleFactor = 0.25;
   
   const scale = Math.min(
     (frameImg.width * scaleFactor) / userImg.width,
